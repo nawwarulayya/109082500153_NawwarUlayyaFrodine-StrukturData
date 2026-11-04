@@ -422,7 +422,7 @@ File ini adalah program utama untuk menguji ADT. Program membuat list kosong, la
 ### Output Unguided 1 :
 
 ##### Output
-![Screenshot Output Unguided 1]()
+![Screenshot Output Unguided 1](https://github.com/nawwarulayya/109082500153_NawwarUlayyaFrodine-StrukturData/blob/main/Modul6/UNGUIDED/doublylist/Output1.png)
 
 
 ### 2. Carilah elemen dengan nomor polisi D001 dengan membuat fungsi baru. fungsi findElm( L : List, x : infotype ) : address
@@ -568,7 +568,7 @@ Program utama membuat list kosong lalu mengisinya langsung di kode dengan tiga d
 ### Output Unguided 2 :
 
 ##### Output
-![Screenshot Output Unguided 2]()
+![Screenshot Output Unguided 2](https://github.com/nawwarulayya/109082500153_NawwarUlayyaFrodine-StrukturData/blob/main/Modul6/UNGUIDED/doublylist/Output2.png)
 
 
 ### 3. Hapus elemen dengan nomor polisi D003 dengan procedure delete.
@@ -770,7 +770,7 @@ Program utama mengisi list langsung di kode dengan tiga data kendaraan (D001, D0
 ### Output Unguided 3 :
 
 ##### Output
-![Screenshot Output Unguided 3]()
+![Screenshot Output Unguided 3](https://github.com/nawwarulayya/109082500153_NawwarUlayyaFrodine-StrukturData/blob/main/Modul6/UNGUIDED/doublylist/Output3.png)
 
 
 ## Kesimpulan
