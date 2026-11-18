@@ -262,7 +262,7 @@ Program melakukan push 3, 4, 8, lalu pop (8 keluar), push 2 dan 3, pop (3 keluar
 ### Output Unguided 1 :
 
 ##### Output
-![Screenshot Output Unguided 1]()
+![Screenshot Output Unguided 1](https://github.com/nawwarulayya/109082500153_NawwarUlayyaFrodine-StrukturData/blob/main/Modul7/UNGUIDED/Output%201.png)
 
 
 ### 2. Tambahkan prosedur pushAscending( in/out S : Stack, in x : integer).
@@ -387,7 +387,7 @@ Program memanggil pushAscending untuk data 3, 4, 8, 2, 3, dan 9. Stack tetap ter
 ### Output Unguided 2 :
 
 ##### Output
-![Screenshot Output Unguided 2]()
+![Screenshot Output Unguided 2](https://github.com/nawwarulayya/109082500153_NawwarUlayyaFrodine-StrukturData/blob/main/Modul7/UNGUIDED/Output%202.png)
 
 
 ### 3. Tambahkan prosedur getInputStream( in/out S : Stack ). Prosedur akan terus membaca dan menerima input user dan memasukkan setiap input ke dalam stack hingga user menekan tombol enter. Contoh: gunakan cin.get() untuk mendapatkan inputan user.
@@ -518,7 +518,7 @@ Program memanggil getInputStream untuk mengisi stack dari input user. Dengan inp
 ### Output Unguided 3 :
 
 ##### Output
-![Screenshot Output Unguided 3]()
+![Screenshot Output Unguided 3](https://github.com/nawwarulayya/109082500153_NawwarUlayyaFrodine-StrukturData/blob/main/Modul7/UNGUIDED/Output%203.png)
 
 
 ## Kesimpulan
