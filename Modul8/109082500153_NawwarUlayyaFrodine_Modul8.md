@@ -335,7 +335,7 @@ File ini adalah program utama untuk menguji ADT Queue. Program membuat queue kos
 ### Output Unguided 1 :
 
 ##### Output
-![Screenshot Output Unguided 1]()
+![Screenshot Output Unguided 1](https://github.com/nawwarulayya/109082500153_NawwarUlayyaFrodine-StrukturData/blob/main/Modul8/UNGUIDED/Output%201.png)
 
 
 ### 2. Buatlah implementasi ADT Queue pada file “queue.cpp” dengan menerapkan mekanisme queue Alternatif 2 (head bergerak, tail bergerak).
@@ -468,7 +468,7 @@ Program utama ini sama dengan soal 1: membuat queue, mencetak header, lalu menja
 ### Output Unguided 2 :
 
 ##### Output
-![Screenshot Output Unguided 2]()
+![Screenshot Output Unguided 2](https://github.com/nawwarulayya/109082500153_NawwarUlayyaFrodine-StrukturData/blob/main/Modul8/UNGUIDED/Output%202.png)
 
 
 ### 3. Buatlah implementasi ADT Queue pada file “queue.cpp” dengan menerapkan mekanisme queue Alternatif 3 (head dan tail berputar).
@@ -596,7 +596,7 @@ Program utama ini sama dengan dua soal sebelumnya dan menjalankan urutan operasi
 ### Output Unguided 3 :
 
 ##### Output
-![Screenshot Output Unguided 3]()
+![Screenshot Output Unguided 3](https://github.com/nawwarulayya/109082500153_NawwarUlayyaFrodine-StrukturData/blob/main/Modul8/UNGUIDED/Output%203.png)
 
 
 ## Kesimpulan
