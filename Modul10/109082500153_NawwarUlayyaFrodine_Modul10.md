@@ -544,7 +544,7 @@ Program utama memasukkan delapan angka ke dalam tree, lalu menampilkannya dengan
 ### Output Unguided 1 :
 
 ##### Output
-![Screenshot Output Unguided 1]()
+![Screenshot Output Unguided 1](https://github.com/nawwarulayya/109082500153_NawwarUlayyaFrodine-StrukturData/blob/main/Modul10/UNGUIDED/Output%201.png)
 
 
 ### 2. 
@@ -680,7 +680,7 @@ Program utama memasukkan data yang sama seperti no 1, lalu memanggil ketiga fung
 ### Output Unguided 2 :
 
 ##### Output
-![Screenshot Output Unguided 2]()
+![Screenshot Output Unguided 2](https://github.com/nawwarulayya/109082500153_NawwarUlayyaFrodine-StrukturData/blob/main/Modul10/UNGUIDED/Output%202.png)
 
 
 ### 3. 
@@ -831,7 +831,7 @@ Program utama membentuk tree sesuai Gambar 10-18 dengan memasukkan angka 6, 4, 7
 ### Output Unguided 3 :
 
 ##### Output
-![Screenshot Output Unguided 3]()
+![Screenshot Output Unguided 3](https://github.com/nawwarulayya/109082500153_NawwarUlayyaFrodine-StrukturData/blob/main/Modul10/UNGUIDED/Output%203.png)
 
 
 ## Kesimpulan
