@@ -1405,7 +1405,8 @@ File ini memperagakan penggunaan multi linked list. Program menambahkan tiga ind
 ### Output Unguided 1 :
 
 ##### Output
-![Screenshot Output Unguided 1]()
+![Screenshot Output Unguided 1.1](https://github.com/nawwarulayya/109082500153_NawwarUlayyaFrodine-StrukturData/blob/main/Modul13/1.%20Output%201.png)
+![Screenshot Output Unguided 1.2](https://github.com/nawwarulayya/109082500153_NawwarUlayyaFrodine-StrukturData/blob/main/Modul13/1.%20Output%202.png)
 
 
 ### 2. CLL
@@ -1683,7 +1684,8 @@ File ini berisi fungsi createData, yang membuat elemen baru dari nama, NIM, jeni
 ### Output Unguided 2 :
 
 ##### Output
-![Screenshot Output Unguided 2]()
+![Screenshot Output Unguided 2.1](https://github.com/nawwarulayya/109082500153_NawwarUlayyaFrodine-StrukturData/blob/main/Modul13/2.%20Output%201.png)
+![Screenshot Output Unguided 2.2](https://github.com/nawwarulayya/109082500153_NawwarUlayyaFrodine-StrukturData/blob/main/Modul13/2.%20Output%202.png)
 
 
 ## Kesimpulan
