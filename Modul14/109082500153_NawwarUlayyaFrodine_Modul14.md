@@ -563,7 +563,7 @@ Program membuat simpul A sampai H dan menghubungkannya sesuai ilustrasi pada mod
 ### Output Unguided 1 :
 
 ##### Output
-![Screenshot Output Unguided 1]()
+![Screenshot Output Unguided 1](https://github.com/nawwarulayya/109082500153_NawwarUlayyaFrodine-StrukturData/blob/main/Modul14/Output%201.png)
 
 
 ### 2. Buatlah prosedur untuk menampilkanhasil penelusuran DFS. Prosedur PrintDFS (Graph G, adrNode N);
@@ -738,7 +738,7 @@ Program membentuk graph yang sama dengan soal 1, lalu menampilkan hasil DFS dari
 ### Output Unguided 2 :
 
 ##### Output
-![Screenshot Output Unguided 2]()
+![Screenshot Output Unguided 2](https://github.com/nawwarulayya/109082500153_NawwarUlayyaFrodine-StrukturData/blob/main/Modul14/Output%202.png)
 
 
 ## Unguided 
@@ -928,11 +928,11 @@ Program membentuk graph A sampai H, lalu menampilkan adjacency list, hasil DFS, 
 ### Output Unguided 3 :
 
 ##### Output
-![Screenshot Output Unguided 3]()
+![Screenshot Output Unguided 3](https://github.com/nawwarulayya/109082500153_NawwarUlayyaFrodine-StrukturData/blob/main/Modul14/Output%203.png)
 
 
 ## Kesimpulan
-Graph dapat diimplementasikan secara dinamis menggunakan multi linked list, dengan list induk sebagai simpul dan list anak sebagai sisi. Pada graph tidak berarah, setiap hubungan harus dicatat pada kedua simpul. DFS menelusuri graph secara mendalam, sedangkan BFS menelusurinya secara melebar, sehingga urutan kunjungan keduanya berbeda meskipun graph yang digunakan sama.
+Graph merupakan struktur data non-linear yang terdiri dari simpul dan sisi, serta dapat diimplementasikan secara dinamis menggunakan multi linked list. Pada graph tidak berarah, setiap hubungan dicatat pada kedua simpul agar dapat dilalui dua arah. Penelusurannya dapat dilakukan dengan DFS, yang menelusuri satu jalur sedalam mungkin, dan BFS, yang mengunjungi simpul per tingkat menggunakan queue. Dari simpul A, DFS menghasilkan urutan A B D H E F C G, sedangkan BFS menghasilkan A B C D E F G H. Hal ini menunjukkan bahwa metode penelusuran memengaruhi urutan kunjungan simpul.
 
 
 ## Referensi
